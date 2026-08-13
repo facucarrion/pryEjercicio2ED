@@ -95,18 +95,19 @@
             // 
             // btnCumplir
             // 
-            this.btnCumplir.Location = new System.Drawing.Point(16, 112);
+            this.btnCumplir.Location = new System.Drawing.Point(16, 113);
             this.btnCumplir.Name = "btnCumplir";
             this.btnCumplir.Size = new System.Drawing.Size(254, 32);
             this.btnCumplir.TabIndex = 6;
             this.btnCumplir.Text = "Cumplir Años";
             this.btnCumplir.UseVisualStyleBackColor = true;
+            this.btnCumplir.Click += new System.EventHandler(this.btnCumplir_Click);
             // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(282, 153);
+            this.ClientSize = new System.Drawing.Size(282, 158);
             this.Controls.Add(this.btnCumplir);
             this.Controls.Add(this.txtEdad);
             this.Controls.Add(this.cmbTipo);
@@ -115,7 +116,7 @@
             this.Controls.Add(this.lblTipo);
             this.Controls.Add(this.lblNombre);
             this.Name = "frmPrincipal";
-            this.Text = "          ";
+            this.Text = "Ejercicio   ";
             this.Load += new System.EventHandler(this.frmPrincipal_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
